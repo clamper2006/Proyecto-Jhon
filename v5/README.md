@@ -1,4 +1,4 @@
-# Venezuela Exporta — web del taller (v4)
+# Venezuela Exporta — web del taller (v5)
 
 HTML + CSS + JS vanilla, sin frameworks ni dependencias en runtime. Es una PWA (manifest + service worker).
 
@@ -82,3 +82,8 @@ Se mantiene HTML/CSS/JS vanilla: es una landing estática, se mantiene entre dos
 - Íconos SVG corregidos (los de las tarjetas de inicio tenían extremos sin redondear y el signo "?" perdía el punto); "Aprende desde cero" usa un libro en vez de "$".
 - Encabezado verificado desde 414 px hasta 320 px de ancho (el botón ya no tapa el nombre).
 - Pendiente (a propósito): tabla de fechas y horarios, cuando se defina el horario del evento.
+
+## Cambios de la v5 (solo patrocinadores)
+- Nuevo bloque **Patrocinadores oficiales** al inicio de `#patrocinadores`: **Amplify × CL Developer**, con eslogan "Haz realidad tu página web con nosotros" y dos botones a sus sitios. La franja de tarjetas de prueba que se desliza queda igual, debajo.
+- Logos en `assets/sponsors/`: `amplify-icon.svg`, `cl-icon-light.svg` (usados), más `cl-icon-dark.svg` y las marcas sueltas `amplify-mark.svg`, `cl-mark-dark.svg`, `cl-mark-light.svg`. Están vectorizados a partir de las capturas; si tienes los SVG/PNG originales, reemplaza esos archivos con el mismo nombre y listo.
+- Los enlaces están en `index.html` (busca `partner--amplify` y `partner--cl`).

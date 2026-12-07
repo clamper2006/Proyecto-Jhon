@@ -1,7 +1,7 @@
 /* Service worker: la app abre sin conexión una vez visitada */
-var V = 'vexporta-v4';
+var V = 'vexporta-v5';
 var SHELL = ['./', 'index.html', 'css/base.css', 'css/utilities.css', 'css/components.css', 'css/hero.css', 'css/sponsors.css', 'css/asistente.css', 'js/config.js', 'js/hero-meta.js', 'js/ui.js', 'js/countdown.js', 'js/registro.js', 'js/hero.js', 'js/patrocinadores.js', 'js/asistente.js',
-  'assets/hero/d-00.webp', 'assets/hero/m-00.webp', 'assets/puerto.svg', 'assets/icon.svg'];
+  'assets/hero/d-00.webp', 'assets/hero/m-00.webp', 'assets/puerto.svg', 'assets/sponsors/amplify-icon.svg', 'assets/sponsors/cl-icon-light.svg', 'assets/icon.svg'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(V).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) { e.waitUntil(caches.keys().then(function (k) { return Promise.all(k.filter(function (x) { return x !== V; }).map(function (x) { return caches.delete(x); })); }).then(function () { return self.clients.claim(); })); });
 self.addEventListener('fetch', function (e) {

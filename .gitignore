@@ -5,6 +5,7 @@
 /fotos de cloudflare para pasarselas/
 /v2/
 /v3/
+/v4/
 
 # Ignorar archivos comprimidos
 *.zip
